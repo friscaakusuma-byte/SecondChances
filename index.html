@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecondChance | Financial Reintegration System</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#120b03;
+    color:#fff3e0;
+}
+
+/* =========================
+   SIDEBAR PREMIUM GEN-Z
+========================= */
+.sidebar{
+    position:fixed;
+    width:270px;
+    height:100vh;
+    padding:20px;
+    color:#1a0f03;
+
+    background:linear-gradient(180deg,#ff9800,#ffcc00);
+    box-shadow:0 0 25px rgba(255,140,0,0.4);
+
+    backdrop-filter:blur(10px);
+    border-right:2px solid rgba(255,255,255,0.2);
+}
+
+/* HEADER SIDEBAR */
+.sidebar h2{
+    margin:0;
+    font-size:22px;
+    font-weight:900;
+}
+
+.sidebar .tag{
+    font-size:12px;
+    margin-top:5px;
+    color:#3a2200;
+}
+
+/* MINI STATUS */
+.ai-status{
+    margin-top:15px;
+    padding:10px;
+    background:rgba(255,255,255,0.4);
+    border-radius:10px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu{
+    margin-top:20px;
+}
+
+.menu button{
+    width:100%;
+    margin:6px 0;
+    padding:12px 10px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+
+    background:rgba(255,255,255,0.75);
+    font-weight:bold;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    transition:0.2s;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ICON STYLE */
+.menu button span{
+    font-size:16px;
+}
+
+/* HOVER EFFECT */
+.menu button:hover{
+    background:#fff;
+    transform:scale(1.03);
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ACTIVE INDICATOR */
+.menu button::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    height:100%;
+    width:0%;
+    background:#ff9800;
+    transition:0.3s;
+    z-index:0;
+}
+
+.menu button:hover::before{
+    width:4px;
+}
+
+/* =========================
+   MAIN AREA
+========================= */
+.main{
+    margin-left:290px;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    background:linear-gradient(145deg,#2a1605,#1a0f03);
+    padding:18px;
+    border-radius:14px;
+    margin-bottom:15px;
+    border:1px solid #ffb300;
+    box-shadow:0 0 10px rgba(255,179,0,0.2);
+    transition:0.2s;
+}
+
+.card:hover{
+    transform:scale(1.01);
+    box-shadow:0 0 20px rgba(255,179,0,0.4);
+}
+
+h2,h3{color:#ffcc66;}
+
+.score{
+    font-size:48px;
+    color:#ffb300;
+}
+
+/* BUTTON */
+button.action{
+    padding:10px 14px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    background:linear-gradient(90deg,#ff9800,#ffcc00);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:3px 8px;
+    background:#ffb300;
+    color:black;
+    border-radius:6px;
+    font-size:12px;
+}
+
+/* MODAL */
+.modal{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:#1a0f03;
+    border:2px solid #ffb300;
+    padding:20px;
+    border-radius:12px;
+    display:none;
+    width:320px;
+}
+
+.modal button{
+    margin-top:10px;
+    width:100%;
+    padding:8px;
+    border:none;
+    background:#ffcc00;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR PREMIUM -->
+<div class="sidebar">
+
+    <h2>⚡ SecondChance</h2>
+    <div class="tag">Financial Reintegration System</div>
+
+    <div class="ai-status" id="aiStatus">
+        🔄 AI Engine: Initializing Trust Layer...
+    </div>
+
+    <div class="menu">
+
+        <button onclick="nav('dashboard')"><span>🏠</span> Dashboard</button>
+        <button onclick="nav('profil')"><span>👤</span> Profil</button>
+        <button onclick="nav('skor')"><span>📊</span> Skor</button>
+        <button onclick="nav('pinjaman')"><span>💰</span> Pinjaman</button>
+        <button onclick="nav('pendamping')"><span>🤝</span> Pendamping</button>
+        <button onclick="nav('peluang')"><span>🚀</span> Opportunity</button>
+
+    </div>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="page">
+
+    <div class="card" style="text-align:center; padding:32px;">
+
+        <h2>⚡ SecondChance Platform</h2>
+
+        <p style="color:#ffd180;">
+            Trust-Based Financial Reintegration System
+        </p>
+
+        <h3>“Kesempatan kedua adalah hak ekonomi, bukan privilese.”</h3>
+
+        <button class="action" onclick="alert('System Activated')">
+            🚀 Masuk Sistem
+        </button>
+
+    </div>
+
+    <div class="card">
+        <h3>📈 Impact Simulation</h3>
+        <p>87% akses modal meningkat</p>
+        <p>62% peluang usaha naik</p>
+        <p>1.2x percepatan reintegrasi</p>
+    </div>
+
+</div>
+
+<!-- PROFIL -->
+<div id="profil" class="page" style="display:none;">
+    <div class="card">
+        <h2>Profil</h2>
+        <input id="nama" placeholder="Nama">
+        <input id="skill" placeholder="Skill">
+        <input id="training" placeholder="Sertifikat">
+        <button class="action" onclick="save()">Simpan</button>
+    </div>
+
+    <div class="card">
+        <p id="data"></p>
+    </div>
+</div>
+
+<!-- SKOR -->
+<div id="skor" class="page" style="display:none;">
+    <div class="card">
+        <h2>Skor Reintegrasi</h2>
+        <div class="score" id="score">0</div>
+        <button class="action" onclick="calc()">Hitung</button>
+        <p id="detail"></p>
+    </div>
+</div>
+
+<!-- PINJAMAN -->
+<div id="pinjaman" class="page" style="display:none;">
+    <div class="card">
+        <h2>Pinjaman</h2>
+        <button class="action" onclick="loan()">Ajukan Dana</button>
+        <p id="loanRes"></p>
+    </div>
+</div>
+
+<!-- PENDAMPING -->
+<div id="pendamping" class="page" style="display:none;">
+    <div class="card">
+        <h2>Pendamping</h2>
+        <ul>
+            <li>UMKM Mentor Network</li>
+            <li>Koperasi Digital</li>
+            <li>Inkubator Bisnis</li>
+            <li>Komunitas Pemuda</li>
+        </ul>
+    </div>
+</div>
+
+<!-- OPPORTUNITY -->
+<div id="peluang" class="page" style="display:none;">
+    <div class="card">
+        <h2>Opportunity</h2>
+        <button class="action" onclick="loadOpp()">Tampilkan</button>
+        <div class="grid" id="list"></div>
+    </div>
+</div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+    <button onclick="closeModal()">Tutup</button>
+</div>
+
+<script>
+
+// NAV
+function nav(p){
+    document.querySelectorAll('.page').forEach(x=>x.style.display='none');
+    document.getElementById(p).style.display='block';
+}
+
+// AI STATUS ANIMATION (BIAR HIDUP)
+let statusText=[
+"🔄 Initializing Trust Layer...",
+"🧠 AI Scoring Engine Active...",
+"🔗 Connecting Community Network...",
+"💳 Building Credit Identity...",
+"🚀 System Ready"
+];
+
+let i=0;
+setInterval(()=>{
+    document.getElementById("aiStatus").innerText=statusText[i];
+    i=(i+1)%statusText.length;
+},1500);
+
+// SAVE
+function save(){
+    let d={n:nama.value,s:skill.value,t:training.value};
+    localStorage.setItem("sc",JSON.stringify(d));
+    show();
+}
+
+function show(){
+    let d=JSON.parse(localStorage.getItem("sc"));
+    if(d){
+        data.innerHTML=`Nama: ${d.n}<br>Skill: ${d.s}<br>Training: ${d.t}`;
+    }
+}
+show();
+
+// SCORE
+function calc(){
+    let d=JSON.parse(localStorage.getItem("sc"))||{};
+    let s=40;
+
+    if(d.n)s+=15;
+    if(d.s)s+=25;
+    if(d.t)s+=20;
+
+    s+=Math.floor(Math.random()*10);
+    if(s>100)s=100;
+
+    score.innerText=s;
+    detail.innerText="Trust + Skill + Community Score";
+}
+
+// LOAN
+function loan(){
+    let s=parseInt(score.innerText);
+    loanRes.innerText=s>=75?"✔ APPROVED":"✘ REJECTED";
+}
+
+// OPPORTUNITY
+let opportunities=[
+{title:"Digital UMKM Starter",desc:"Modal & pelatihan usaha digital"},
+{title:"Inkubasi Bisnis",desc:"Mentoring 3 bulan intensif"},
+{title:"Kerja Logistik",desc:"Penghasilan harian fleksibel"},
+{title:"Koperasi Mikro",desc:"Pinjaman komunitas rendah bunga"}
+];
+
+function loadOpp(){
+    list.innerHTML="";
+    opportunities.forEach(o=>{
+        let div=document.createElement("div");
+        div.className="card";
+        div.innerHTML=`<div class='badge'>OPPORTUNITY</div><h3>${o.title}</h3><p>${o.desc}</p>`;
+        div.onclick=()=>openModal(o);
+        list.appendChild(div);
+    });
+}
+
+function openModal(o){
+    mTitle.innerText=o.title;
+    mDesc.innerText=o.desc;
+    modal.style.display="block";
+}
+
+function closeModal(){
+    modal.style.display="none";
+}
+
+</script>
+
+</body>
+</html>
